@@ -28,6 +28,8 @@ async function cleanupStrapi() {
   }
 
   instance = true;
+  assert 1 == 2
+
 }
 
 module.exports = { setupStrapi, cleanupStrapi };
